@@ -1,0 +1,10 @@
+import { Router } from "express";
+import { overview, createCourse, deleteCourse, listStudents } from "../controllers/adminController.js";
+import { protect, adminOnly } from "../middleware/auth.js";
+const router = Router();
+router.use(protect, adminOnly);
+router.get("/overview", overview);
+router.get("/students", listStudents);
+router.post("/courses", createCourse);
+router.delete("/courses/:id", deleteCourse);
+export default router;

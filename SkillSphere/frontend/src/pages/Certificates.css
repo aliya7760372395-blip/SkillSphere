@@ -1,0 +1,258 @@
+
+/* Main Certificates Page */
+.certificates-page {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f7fc;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+/* Header */
+.certificates-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.certificates-header h1 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+.certificates-header p {
+  font-size: 15px;
+  color: #64748b;
+}
+
+.certificates-icon {
+  color: #2563eb;
+  background: #e0eaff;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+/* Certificate Summary */
+.certificates-summary {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid #e2e8f0;
+}
+
+.summary-icon {
+  background: #e0eaff;
+  color: #2563eb;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.certificates-summary h2 {
+  color: #2563eb;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.certificates-summary p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Certificates Grid */
+.certificates-grid {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(280px, 1fr)
+  );
+  gap: 25px;
+}
+
+/* Certificate Card */
+.certificate-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.certificate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.12);
+}
+
+.certificate-card-icon {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+/* Completed Badge */
+.certificate-status {
+  display: inline-block;
+  background: #dcfce7;
+  color: #15803d;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+/* Course Name */
+.certificate-card h3 {
+  color: #1e293b;
+  font-size: 19px;
+  margin-bottom: 12px;
+}
+
+/* Description */
+.certificate-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Completion Date */
+.certificate-date {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin: 22px 0;
+  padding-top: 15px;
+  border-top: 1px solid #e2e8f0;
+  font-size: 14px;
+  color: #475569;
+}
+
+/* View Certificate Button */
+.view-certificate-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 13px 18px;
+  background: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  box-sizing: border-box;
+  transition: background 0.3s ease;
+}
+
+.view-certificate-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Empty Certificates */
+.certificates-empty {
+  background: #ffffff;
+  padding: 60px 25px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.certificates-empty svg {
+  color: #2563eb;
+  margin-bottom: 15px;
+}
+
+.certificates-empty h2 {
+  color: #1e293b;
+  font-size: 23px;
+  margin-bottom: 12px;
+}
+
+.certificates-empty p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  max-width: 450px;
+  margin: 0 auto 25px;
+}
+
+/* Explore Courses Button */
+.explore-courses-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  background: #2563eb;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.explore-courses-btn:hover {
+  background: #1d4ed8;
+}
+
+/* Loading */
+.certificates-loading {
+  padding: 60px 20px;
+  text-align: center;
+  color: #2563eb;
+  font-size: 17px;
+}
+
+/* Error */
+.certificates-error {
+  padding: 40px;
+  text-align: center;
+  color: #dc2626;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .certificates-page {
+    padding: 18px;
+  }
+
+  .certificates-header h1 {
+    font-size: 24px;
+  }
+
+  .certificates-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certificates-summary {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .certificates-header {
+    align-items: flex-start;
+  }
+
+  .certificates-header p {
+    font-size: 13px;
+  }
+
+  .certificates-icon {
+    padding: 10px;
+  }
+
+  .certificates-empty {
+    padding: 40px 15px;
+  }
+}

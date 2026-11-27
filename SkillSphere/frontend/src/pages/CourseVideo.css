@@ -1,0 +1,442 @@
+
+.course-video-page {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #f4f7fb;
+  color: #1e293b;
+  font-family: Arial, sans-serif;
+}
+
+/* Course Header */
+
+.course-header {
+  background: linear-gradient(135deg, #172554, #2563eb);
+  color: white;
+  padding: 45px;
+  border-radius: 18px;
+  margin-bottom: 35px;
+}
+
+.course-tag {
+  display: inline-block;
+  background: rgba(255,255,255,0.18);
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.course-header h1 {
+  font-size: 34px;
+  margin: 20px 0 12px;
+}
+
+.course-header p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #e0e7ff;
+}
+
+/* Course Progress Card */
+
+.course-progress-card {
+  background: white;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.course-progress-card h2 {
+  color: #172554;
+  font-size: 23px;
+  margin-bottom: 20px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.progress-info strong {
+  color: #16a34a;
+  font-size: 24px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 15px;
+  background: #e2e8f0;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  border-radius: 20px;
+  transition: width 0.5s ease;
+}
+
+.completion-status {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 20px;
+  color: #334155;
+  font-weight: 600;
+}
+
+.completion-status p {
+  margin: 0;
+}
+
+/* Section Title */
+
+.section-title {
+  margin: 30px 0 20px;
+  font-size: 25px;
+  color: #172554;
+}
+
+/* Lesson Cards */
+
+.lesson-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+}
+
+.lesson-card h3 {
+  font-size: 21px;
+  margin-bottom: 20px;
+  color: #1d4ed8;
+}
+
+/* Video Container */
+
+.video-container {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #000;
+}
+
+.video-container iframe {
+  display: block;
+  width: 100%;
+  border: none;
+}
+
+/* PDF Viewer */
+
+.lesson-card iframe:not(.video-container iframe) {
+  display: block;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  margin: 15px 0;
+  box-sizing: border-box;
+}
+
+.pdf-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.pdf-view-btn,
+.pdf-download-btn,
+.back-btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.pdf-view-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.pdf-download-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.pdf-view-btn:hover,
+.pdf-download-btn:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+/* Mark as Completed Buttons */
+
+.complete-btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  margin-top: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.complete-btn:hover:not(:disabled) {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.complete-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Completed Status */
+
+.completed-btn {
+  background: #16a34a;
+  color: white;
+}
+
+.completed-btn:disabled {
+  opacity: 1;
+  background: #16a34a;
+}
+
+/* Success and Information Messages */
+
+.course-message {
+  background: #eff6ff;
+  color: #1e40af;
+  border: 1px solid #bfdbfe;
+  padding: 15px;
+  margin-top: 20px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* Additional Lesson Content */
+
+.lesson-content {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #475569;
+  white-space: pre-wrap;
+}
+
+/* Empty Materials */
+
+.empty-materials {
+  background: white;
+  padding: 35px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+/* Certificate Section */
+
+.certificate-section {
+  background: linear-gradient(135deg, #eff6ff, #f0fdf4);
+  border: 1px solid #dbeafe;
+  padding: 35px;
+  border-radius: 18px;
+  margin: 30px 0;
+  text-align: center;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+
+.certificate-section h2 {
+  color: #172554;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.certificate-section h3 {
+  color: #334155;
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.certificate-section p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 15px 0;
+}
+
+/* Download Certificate Button */
+
+.certificate-btn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.certificate-btn:hover:not(:disabled) {
+  background: #15803d;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(22,163,74,0.25);
+}
+
+.certificate-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+/* Locked Certificate */
+
+.locked-btn {
+  background: #94a3b8;
+  color: white;
+  box-shadow: none;
+}
+
+/* Back Button */
+
+.back-btn {
+  background: #172554;
+  color: white;
+  margin-top: 25px;
+}
+
+.back-btn:hover {
+  background: #2563eb;
+}
+
+/* Loading and Error */
+
+.loading-box,
+.error-box {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.loader {
+  width: 45px;
+  height: 45px;
+  border: 5px solid #dbeafe;
+  border-top: 5px solid #2563eb;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Keyboard Accessibility */
+
+.course-video-page button:focus-visible,
+.course-video-page a:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 4px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 768px) {
+
+  .course-video-page {
+    padding: 20px 4%;
+  }
+
+  .course-header {
+    padding: 25px;
+  }
+
+  .course-header h1 {
+    font-size: 25px;
+  }
+
+  .course-header p {
+    font-size: 14px;
+  }
+
+  .section-title {
+    font-size: 21px;
+  }
+
+  .lesson-card {
+    padding: 15px;
+  }
+
+  .lesson-card h3 {
+    font-size: 18px;
+  }
+
+  .video-container iframe {
+    height: 230px;
+  }
+
+  .lesson-card iframe {
+    max-width: 100%;
+  }
+
+  .pdf-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pdf-buttons a {
+    text-align: center;
+  }
+
+  .course-progress-card {
+    padding: 20px;
+  }
+
+  .course-progress-card h2 {
+    font-size: 20px;
+  }
+
+  .completion-status {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .complete-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .certificate-section {
+    padding: 25px 15px;
+  }
+
+  .certificate-section h2 {
+    font-size: 21px;
+  }
+
+  .certificate-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}
